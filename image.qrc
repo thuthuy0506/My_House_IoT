@@ -1,0 +1,13 @@
+<RCC>
+    <qresource prefix="/myimage">
+        <file>images/lamp_on.png</file>
+        <file>images/lamp_off.png</file>
+        <file>images/fan_on.png</file>
+        <file>images/fan_off.png</file>
+        <file>images/air_on.png</file>
+        <file>images/air_off.png</file>
+        <file>images/tv_on.png</file>
+        <file>images/tv_off.png</file>
+        <file>logo.jpg</file>
+    </qresource>
+</RCC>
